@@ -1,0 +1,19 @@
+# JobHunter Agent 一键启动（后端 API）
+# 用法：docker compose up -d   → http://127.0.0.1:8000（docs 在 /docs）
+# 前端仍建议本地 npm run dev（见 README），避免镜像体积膨胀
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      # mock 模式无需 Key 即可体验全功能；接真实模型时取消注释并填 Key
+      LLM_MODE: mock
+      # DEEPSEEK_API_KEY: sk-xxxx
+      DATABASE_URL: sqlite:////srv/data/jobhunter.db
+      UPLOAD_DIR: /srv/data/uploads
+    volumes:
+      - jh-data:/srv/data
+
+volumes:
+  jh-data:

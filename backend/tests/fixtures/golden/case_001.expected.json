@@ -1,0 +1,33 @@
+{
+  "name": "张三",
+  "position_intent": "前端开发工程师",
+  "phone": "13812345678",
+  "email": "zhangsan@example.com",
+  "city": "成都",
+  "education": [
+    {
+      "type": "education",
+      "title": "南京审计大学",
+      "org": "信息管理",
+      "period": "2018.09 - 2022.06"
+    }
+  ],
+  "work_experience": [
+    {
+      "type": "work",
+      "title": "前端开发工程师",
+      "org": "某互联网科技公司",
+      "period": "2022.07 - 至今"
+    }
+  ],
+  "projects": [
+    {
+      "type": "project",
+      "title": "AI 简历助手",
+      "org": "全栈开发",
+      "period": "2023.03 - 2023.09"
+    }
+  ],
+  "skills_include": ["React", "TypeScript", "Node.js", "FastAPI", "MySQL", "Docker"],
+  "summary_contains": "3 年前端开发经验"
+}
